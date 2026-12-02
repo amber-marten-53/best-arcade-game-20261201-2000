@@ -1,0 +1,7 @@
+/HANDOFF.md
+/output/
+/out/
+/node_modules/
+*.keypair.json
+.env
+.DS_Store

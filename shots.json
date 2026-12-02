@@ -1,0 +1,6 @@
+[
+  { "name": "01-ionwake-cover.jpg", "query": "?shot=title" },
+  { "name": "02-first-contact.jpg", "query": "?shot=play" },
+  { "name": "03-choir-phase-two.jpg", "query": "?shot=choir" },
+  { "name": "04-flight-record.jpg", "query": "?shot=end" }
+]

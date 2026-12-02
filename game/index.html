@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070d20">
+  <meta name="description" content="IONWAKE — graze the Choir's falling signals. Strike back with an ion pulse.">
+  <title>IONWAKE — Strike the signal</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./boot.js"></script>
+</head>
+<body>
+  <main id="arcade" aria-label="IONWAKE arcade game">
+    <section id="screen" aria-label="Game screen">
+      <canvas id="game" width="1000" height="800" aria-label="IONWAKE, a keyboard and mouse arcade shooter"></canvas>
+      <div id="overlay" class="overlay hidden" aria-live="polite">
+        <div class="dialog">
+          <p class="eyebrow">SIGNAL LOST / SIGNAL FOUND</p>
+          <h1 id="dialog-title"></h1>
+          <p id="dialog-score"></p>
+          <p class="dialog-hint">ENTER / SPACE / CLICK — PLAY AGAIN</p>
+        </div>
+      </div>
+    </section>
+    <nav id="access" aria-label="Game controls">
+      <button id="start-button" type="button">START / RESUME</button>
+      <button id="pause-button" type="button">PAUSE <kbd>P</kbd></button>
+      <button id="sound-button" type="button" aria-pressed="false">SOUND ON <kbd>M</kbd></button>
+    </nav>
+    <p id="help">ARROWS / WASD MOVE · SHIFT FOCUS · X PULSE · P PAUSE</p>
+  </main>
+</body>
+</html>
